@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: seven-flip-rooms
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /

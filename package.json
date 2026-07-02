@@ -1,0 +1,17 @@
+{
+  "name": "seven-flip-rooms",
+  "version": "1.0.0",
+  "description": "A web-based room card game inspired by Flip 7: push your luck, draw unique numbers, bank points, and play with 2-8 players.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
